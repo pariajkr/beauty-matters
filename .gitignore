@@ -1,0 +1,27 @@
+# Secrets / local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / local runtime
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.envrc
+*.log
+
+# Local database files and dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.sql.gz
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
