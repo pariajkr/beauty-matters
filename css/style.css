@@ -1,0 +1,499 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #412731;
+    background: #fff3f6;
+}
+
+.topbar {
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 56px;
+    background: #fff8fa;
+    border-bottom: 1px solid #f5cad4;
+}
+
+.brand {
+    color: #d66584;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 38px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand span {
+    font-size: 22px;
+    margin-left: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+nav a {
+    color: #34202a;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 0;
+}
+
+nav a:hover {
+    color: #d66584;
+    border-bottom: 2px solid #d66584;
+}
+
+.page {
+    min-height: calc(100vh - 152px);
+    padding: 42px 36px;
+    background: linear-gradient(180deg, #fff3f6 0%, #fff9fb 100%);
+}
+
+.hero {
+    max-width: 1320px;
+    margin: 0 auto 34px auto;
+    min-height: 520px;
+    border: 1px solid #f3bcc9;
+    border-radius: 24px;
+    padding: 62px;
+    background:
+        linear-gradient(90deg, rgba(255, 246, 248, 0.98) 0%, rgba(255, 246, 248, 0.8) 45%, rgba(255, 246, 248, 0.08) 100%),
+        url("/static/hero_skincare.jpg");
+    background-size: cover;
+    background-position: center right;
+    box-shadow: 0 22px 60px rgba(211, 105, 131, 0.18);
+}
+
+.hero h1 {
+    max-width: 600px;
+    margin: 0 0 20px 0;
+    color: #3d252e;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 64px;
+    line-height: 1.06;
+    font-weight: 500;
+}
+
+.hero h1 span {
+    color: #d66584;
+}
+
+.hero p {
+    max-width: 430px;
+    color: #73505a;
+    font-size: 20px;
+    line-height: 1.55;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.card {
+    max-width: 1120px;
+    margin: 0 auto 28px auto;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid #f3bcc9;
+    border-radius: 22px;
+    padding: 42px;
+    box-shadow: 0 18px 45px rgba(210, 102, 129, 0.12);
+}
+
+.card.narrow {
+    max-width: 760px;
+}
+
+.card.left-card {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+h1,
+h2,
+h3 {
+    color: #3d252e;
+}
+
+h2 {
+    margin: 0 0 24px 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 44px;
+    font-weight: 500;
+}
+
+h3 {
+    margin: 0 0 14px 0;
+    color: #c95072;
+    font-size: 22px;
+}
+
+.small {
+    color: #82646d;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    margin: 0 0 8px 0;
+    color: #34202a;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    min-height: 56px;
+    margin: 0 0 22px 0;
+    padding: 14px 16px;
+    border: 1px solid #ef9fb3;
+    border-radius: 12px;
+    background: white;
+    color: #34202a;
+    font-size: 17px;
+    outline: none;
+}
+
+textarea {
+    min-height: 190px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #d66584;
+    box-shadow: 0 0 0 4px rgba(214, 101, 132, 0.14);
+}
+
+input[name="keyword"] {
+    text-transform: lowercase;
+}
+
+button,
+.button {
+    display: inline-block;
+    min-width: 170px;
+    padding: 15px 26px;
+    border: 2px solid #d66584;
+    border-radius: 6px;
+    background: #d66584;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+    background: #bc4f70;
+    border-color: #bc4f70;
+}
+
+.secondary,
+.button.secondary {
+    background: white;
+    color: #d66584;
+    border: 2px solid #d66584;
+}
+
+.secondary:hover,
+.button.secondary:hover {
+    background: #fff0f4;
+    color: #bc4f70;
+}
+
+.danger {
+    background: #b4233b;
+    border-color: #b4233b;
+}
+
+.danger:hover {
+    background: #8f1d30;
+    border-color: #8f1d30;
+}
+
+.message {
+    max-width: 900px;
+    margin: 0 auto 18px auto;
+    padding: 15px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.success {
+    background: #eaf8ef;
+    color: #24683a;
+    border: 1px solid #bfe8cb;
+}
+
+.error {
+    background: #fff0f2;
+    color: #b4233b;
+    border: 1px solid #f2b8c2;
+}
+
+.feed-layout {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.feed-left,
+.feed-right {
+    max-width: none;
+    margin: 0;
+}
+
+.feed-right {
+    max-height: 760px;
+    overflow-y: auto;
+}
+
+.post {
+    margin: 0 0 18px 0;
+    padding: 24px;
+    background: white;
+    border: 1px solid #f4c6d0;
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(203, 112, 136, 0.1);
+}
+
+.post header {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 12px;
+    color: #c95072;
+}
+
+.post p {
+    color: #412731;
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+.small-button {
+    min-width: 96px;
+    padding: 10px 16px;
+    font-size: 14px;
+}
+
+.search-form {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.search-form input {
+    margin: 0;
+}
+
+.search-form button {
+    min-width: 140px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border: 1px solid #f2c2cd;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    padding: 14px;
+    background: #ffe4eb;
+    color: #a6425c;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-top: 1px solid #f5d3da;
+    color: #412731;
+}
+
+footer {
+    text-align: center;
+    padding: 26px;
+    background: #f7ccd6;
+    color: #8b4e5d;
+    font-size: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .topbar {
+        height: auto;
+        flex-direction: column;
+        gap: 18px;
+        padding: 22px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .page {
+        padding: 26px 16px;
+    }
+
+    .hero {
+        padding: 36px 24px;
+        background:
+            linear-gradient(180deg, rgba(255, 246, 248, 0.96) 0%, rgba(255, 246, 248, 0.78) 100%),
+            url("/static/hero_skincare.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .feed-layout,
+    .search-form {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+
+    .search-form button {
+        width: 100%;
+    }
+}
+
+.post-tags {
+    margin-bottom: 10px;
+}
+
+.post-tags span,
+.table-category {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #fff0f4;
+    border: 1px solid #f3bdca;
+    color: #c85d78;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.post-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 14px;
+}
+
+.post-actions form {
+    margin: 0;
+}
+
+a.button.small-button {
+    min-width: 96px;
+    padding: 10px 16px;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+
+.search-form select {
+    min-width: 220px;
+    margin: 0;
+}
+
+.search-form label {
+    display: none;
+}
+
+
+.my-posts-card {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid #c8e6cf;
+}
+
+.my-post {
+    border-left: 4px solid #79c58a;
+}
+
+.admin-note {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border: 2px solid #64b878;
+    background: #f0fff3;
+    border-radius: 10px;
+    color: #225c31;
+}
+
+.admin-note strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #1f6b34;
+}
+
+.admin-note p {
+    margin: 0;
+}
+
+.admin-note-form {
+    border: 2px solid #64b878;
+    background: #f0fff3;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.admin-note-form textarea {
+    min-height: 80px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+.green-button {
+    background: #4fa763;
+    color: white;
+}
+
+.green-button:hover {
+    background: #3f8e52;
+}
+
+.my-messages-inside {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid #f1c4cf;
+}
+
+.my-messages-inside h2 {
+    margin-top: 0;
+}
+
+
+.community-home-card {
+    max-height: 720px;
+    overflow-y: auto;
+}
